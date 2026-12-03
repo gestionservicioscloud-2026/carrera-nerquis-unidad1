@@ -1,0 +1,38 @@
+name: Verificar taller de integracion
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Verificar archivos obligatorios
+        run: |
+          test -s BITACORA.md
+          test -s taller-NN-integracion/README.md
+          test -s taller-NN-integracion/datos/ventas.csv
+          test -s taller-NN-integracion/datos/laptop.json
+
+      - name: Verificar evidencias
+        run: |
+          for archivo in 01-archivos 02-bd 03-api 04-mensajeria; do
+            test -s "taller-NN-integracion/evidencias/$archivo.png" || exit 1
+            echo "Evidencia correcta: $archivo.png"
+          done
+
+      - name: Verificar las cinco partes
+        run: |
+          for parte in 1 2 3 4 5; do
+            grep -q "## Parte $parte" taller-NN-integracion/README.md || exit 1
+          done
+          echo "Las cinco partes estan presentes"
