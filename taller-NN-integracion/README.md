@@ -55,7 +55,7 @@ Escenario 3 propuesto provisionalmente, pendiente de confirmar la asignación de
 - [x] Respondí las preguntas (a) y (b) de las partes 1 a 4.
 - [x] Las capturas muestran mi usuario y el puerto 8002 en la prueba de API; no contienen contraseñas visibles.
 - [x] Hice al menos cinco commits etiquetados con el nombre del taller (verificar historial tras subir).
-- [ ] La revisión automática de Actions aparece en verde (pendiente de verificar).
+- [x] La revisión automática de Actions aparece en verde.
 
 ## Fuentes y apoyo
 
