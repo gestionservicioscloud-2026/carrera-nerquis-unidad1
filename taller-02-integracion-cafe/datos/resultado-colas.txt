@@ -1,0 +1,16 @@
+SEMANA 6 - CAFE NUBE
+PARTE 4 - MENSAJERIA
+
+Pedidos recibidos: 3
+Pedidos distribuidos a cocina: 3
+Pedidos distribuidos a caja: 3
+
+Estado final:
+Entrada: 0 pedidos
+Cola de cocina: 0 pedidos pendientes
+Cola de caja: 3 pedidos pendientes
+Pedidos procesados por cocina: 3
+
+Resultado:
+La cocina proceso los tres pedidos y la caja
+conservo sus tres pedidos pendientes.
