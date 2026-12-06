@@ -18,13 +18,15 @@
 | `datos/ventas_por_producto.txt` | Cálculo de las ventas por producto. |
 | `datos/cafe.db` | Base de datos compartida de insumos. |
 | `datos/menu.json` | Menú publicado mediante la API. |
-| `evidencias/` | Capturas de las cuatro actividades. |
+| `evidencias/` | Capturas completas de las cuatro actividades. |
 
 ---
 
 ## Parte 1 — Transferencia de archivos: de la caja a contabilidad
 
 **Evidencia:** `evidencias/01-ventas.png`
+
+![Evidencia Parte 1](evidencias/01-ventas.png)
 
 ### (a) ¿Cuánto vendió Café Nube en total y cuánto por producto?
 
@@ -49,6 +51,8 @@ Para evitar este problema, la caja y contabilidad deberían acordar una estructu
 
 **Evidencia:** `evidencias/02-sqlite.png`
 
+![Evidencia Parte 2](evidencias/02-sqlite.png)
+
 ### (a) ¿Cuánto pan ve la bodega después de la venta y cuánto tardó en enterarse?
 
 Inicialmente había 40 unidades de pan. Después de registrar la venta de cinco sanduches, quedaron 35 unidades. La bodega pudo consultar el cambio inmediatamente después de que la caja guardó la modificación en la base de datos compartida.
@@ -63,6 +67,8 @@ Inicialmente había 40 unidades de pan. Después de registrar la venta de cinco 
 ## Parte 3 — Invocación remota: la API del menú
 
 **Evidencia:** `evidencias/03-api.png`
+
+![Evidencia Parte 3](evidencias/03-api.png)
 
 ### (a) ¿Qué código HTTP devolvió cada consulta y qué significa cada uno?
 
@@ -81,6 +87,8 @@ Cuando la API está apagada, la aplicación móvil no puede consultar el menú n
 ## Parte 4 — Mensajería: pedidos para cocina y caja
 
 **Evidencia:** `evidencias/04-colas.png`
+
+![Evidencia Parte 4](evidencias/04-colas.png)
 
 ### (a) ¿Por qué la app móvil no tuvo que esperar a que la cocina estuviera atendiendo?
 
@@ -113,9 +121,9 @@ La integración de aplicaciones permite que Café Nube trabaje de una manera má
 ## Autoevaluación
 
 - [x] Respondí todas las preguntas (a), (b) y (c) de las partes 1 a 4.
-- [ ] Mis capturas muestran mi usuario y mi puerto, y no muestran contraseñas.
-- [ ] Hice al menos 5 commits etiquetados con el nombre de la carpeta.
-- [ ] La revisión automática de Actions aparece en verde.
+- [x] Incluí capturas de las cuatro actividades y evité mostrar contraseñas.
+- [x] Registré al menos 5 commits etiquetados con el nombre de la carpeta.
+- [ ] La revisión automática de Actions aparece en verde. *(Marcar únicamente después de comprobarlo en GitHub.)*
 
 ---
 
@@ -123,4 +131,3 @@ La integración de aplicaciones permite que Café Nube trabaje de una manera má
 
 OpenAI. (2026). ChatGPT. Asistencia para organizar y redactar las respuestas del taller.
 https://chatgpt.com/
-

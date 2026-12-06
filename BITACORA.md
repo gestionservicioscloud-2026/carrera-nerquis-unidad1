@@ -3,22 +3,25 @@
 ## Taller: Integración de aplicaciones en Café Nube
 
 **Estudiante:** Nerquis Alexander Carrera Gaibor
-
 **Usuario:** Nerquis2025
-
 **Número de lista:** 02
+**Repositorio:** `gestionservicioscloud-2026/carrera-nerquis-unidad1`
 
 ### Problema encontrado
 
-Durante la preparación del tercer commit, Git mostró un error porque no encontró la captura 03-api.png dentro de la carpeta evidencias.
+Durante la preparación del tercer commit, Git mostró el siguiente error:
+
+`fatal: pathspec 'taller-02-integracion-cafe/evidencias/03-api.png' did not match any files`
+
+El problema ocurrió porque intenté agregar una captura que todavía no había guardado en la carpeta de evidencias.
 
 ### Solución aplicada
 
-Revisé la ruta del archivo y comprobé que la captura todavía no estaba guardada. La solución consiste en guardar primero la imagen en la carpeta evidencias y después agregarla al repositorio utilizando git add.
+Revisé la ruta indicada y comprobé que el archivo de la captura no existía todavía. Identifiqué que primero debía guardar la imagen dentro de la carpeta `evidencias/` y después agregarla con `git add`.
 
 ### Aprendizaje
 
-Aprendí que Git solamente puede agregar archivos que existen en la ruta indicada. También comprendí la importancia de revisar la organización de las carpetas antes de realizar un commit.
+Aprendí que Git solamente puede agregar archivos que existen en la ruta indicada. También comprendí que es importante revisar las rutas y comprobar que las evidencias estén guardadas antes de preparar un commit.
 
 ### Actividades realizadas
 

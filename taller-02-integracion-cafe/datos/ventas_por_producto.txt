@@ -1,3 +1,4 @@
 cafe americano: 4.50
 jugo natural: 5.40
 sanduche mixto: 8.25
+Total: 18.15
