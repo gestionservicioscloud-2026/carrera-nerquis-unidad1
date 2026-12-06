@@ -1,0 +1,17 @@
+SEMANA 6 - CAFE NUBE
+PARTE 5 - RECOMENDACION
+
+1. Control de inventario:
+Estilo: Base de datos compartida.
+Servicio AWS: Amazon RDS.
+Justificacion: Permite consultar los datos actualizados y compartir la informacion entre caja y bodega.
+
+2. Cierre diario de ventas:
+Estilo: Transferencia de archivos.
+Servicio AWS: Amazon S3.
+Justificacion: Permite intercambiar archivos CSV por lotes y consultar la informacion cuando contabilidad la necesite.
+
+3. Distribucion de pedidos:
+Estilo: Mensajeria.
+Servicio AWS: Amazon SNS y Amazon SQS.
+Justificacion: Reduce el acoplamiento y permite procesar mensajes de forma asincrona aunque alguna aplicacion no este disponible.
