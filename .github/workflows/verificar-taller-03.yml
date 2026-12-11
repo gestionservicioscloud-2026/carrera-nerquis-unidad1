@@ -1,0 +1,27 @@
+name: Verificar Taller 03 - Opciones Cloud
+
+on: [push, pull_request]
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Verificar archivos
+        run: |
+          cd taller-03-opciones-cloud
+          test -s README.md
+          test -s taller-opciones-cloud.xlsx
+          test -s informe/G02-informe-opciones-cloud.pdf
+          test -s evidencias/01-latencia.md
+          test -s evidencias/02-evidencia-del-desarrollo.pdf
+          test -s evidencias/03-validacion-calculos.md
+          echo "Estructura del taller verificada correctamente"
+
+      - name: Verificar bitacora
+        run: |
+          test -s BITACORA.md
+          echo "Bitacora encontrada correctamente"
