@@ -27,7 +27,15 @@ disponibilidad y facilidad de administración.
 | README.md | Documentación del taller. |
 | taller-opciones-cloud.xlsx | Cotizaciones, TCO, sensibilidad y matriz de decisión. |
 | informe/ | Carpeta destinada al informe académico. |
-| evidencias/01-latencia.md | Resultados de la medición de latencia. |
+| evidencias/01-latencia.md | Resultados de latencia. |
+| evidencias/02-evidencia-del-desarrollo.pdf | Evidencia del desarrollo. |
+| evidencias/03-validacion-calculos.md | Validación de cálculos. |
+| evidencias/04-github-actions.pdf | Evidencia de GitHub Actions. |
+| evidencias/05-cotizacion-aws-ec2.pdf | Cotización AWS EC2. |
+| evidencias/06-cotizacion-aws-ec2-ondemand.pdf | Cotización AWS EC2 On-Demand. |
+| evidencias/07-cotizacion-aws-sagemaker.pdf | Cotización AWS SageMaker. |
+| evidencias/08-compra-equipos-precios-publicos.md | Precios públicos de equipos. |
+| evidencias/09-revision-servidor-gpu-ups-garantia.md | Revisión del servidor, GPU, UPS y garantía. |
 
 ## 4. Opciones cotizadas
 
@@ -138,6 +146,12 @@ y organización de la documentación.
 ### Documentos y evidencias
 
 - [Informe académico en PDF](informe/G02-informe-opciones-cloud.pdf)
-- [Evidencia de latencia](evidencias/02-evidencia-del-desarrollo.pdf)
+- [Evidencia del desarrollo](evidencias/02-evidencia-del-desarrollo.pdf)
 - [Medición de latencia](evidencias/01-latencia.md)
 - [Validación de cálculos](evidencias/03-validacion-calculos.md)
+- [GitHub Actions](evidencias/04-github-actions.pdf)
+- [Cotización AWS EC2](evidencias/05-cotizacion-aws-ec2.pdf)
+- [Cotización AWS EC2 On-Demand](evidencias/06-cotizacion-aws-ec2-ondemand.pdf)
+- [Cotización AWS SageMaker](evidencias/07-cotizacion-aws-sagemaker.pdf)
+- [Compra de equipos y precios públicos](evidencias/08-compra-equipos-precios-publicos.md)
+- [Revisión de servidor, GPU, UPS y garantía](evidencias/09-revision-servidor-gpu-ups-garantia.md)
