@@ -1,13 +1,16 @@
-# Taller NN - Asistente legal con IA: Opciones Cloud
+# Taller 03 - Asistente legal con IA: Opciones Cloud
 
 IFT 320 | Gestión de Servicios Cloud A | Unidad 4
 
 ## 1. Integrantes y grupo
 
-- Grupo: pendiente de confirmar.
-- Integrante: Nerquis Alexander Carrera Gaibor.
-- Integrantes restantes: pendientes de confirmar.
-- Fecha de elaboración: 10/12/2026.
+- Grupo: G02.
+- Integrantes:
+  - Nerquis Alexander Carrera Gaibor.
+  - Luis José Pin Trujillo.
+  - Diego Daniel Loza Briones.
+- Docente: David Hernán Guevara Guevara.
+- Fecha de entrega: 10/12/2026.
 
 ## 2. Descripción del proyecto
 
@@ -131,3 +134,10 @@ y organización de la documentación.
 - [ ] README revisado en GitHub.
 - [ ] Cinco commits realizados y Actions en verde.
 - [ ] Enlace entregado en Canvas.
+
+### Documentos y evidencias
+
+- [Informe académico en PDF](informe/G02-informe-opciones-cloud.pdf)
+- [Evidencia de latencia](evidencias/02-evidencia-del-desarrollo.pdf)
+- [Medición de latencia](evidencias/01-latencia.md)
+- [Validación de cálculos](evidencias/03-validacion-calculos.md)

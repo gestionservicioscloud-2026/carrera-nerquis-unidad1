@@ -31,7 +31,7 @@ Aprendí que Git solamente puede agregar archivos que existen en la ruta indicad
 - Simulación de mensajería mediante colas.
 - Selección de estilos de integración para Café Nube.
 
-## Taller NN - Opciones Cloud
+## Taller 03 - Opciones Cloud
 
 ### Fecha: 10/12/2026
 
