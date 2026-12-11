@@ -45,8 +45,8 @@ el servidor, la garantía y las tarifas pendientes.
 | Opción | TCO con IVA (USD) | Sin gastos comunes (USD) | Puesto provisional |
 | --- | ---: | ---: | ---: |
 | Equipos propios | Pendiente | Pendiente | - |
-| IaaS | 99,598.56 | 27,598.56 | 3 |
-| PaaS | 100,857.46 | 28,857.46 | 4 |
+| IaaS | 99,678.05 | 27,678.05 | 3 |
+| PaaS | 100,880.31 | 28,880.31 | 4 |
 | SaaS A | 74,213.24 | 2,213.24 | 1 |
 | SaaS B | 82,350.00 | 10,350.00 | 2 |
 
