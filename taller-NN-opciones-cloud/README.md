@@ -1,72 +1,133 @@
-# Taller NN — ¿Comprar equipos, IaaS, PaaS o SaaS? Asistente legal con IA
+# Taller NN - Asistente legal con IA: Opciones Cloud
 
-> IFT 320 · Gestión de Servicios Cloud A · Unidad 4: Economía y migración en la nube.
-> Reemplaza todo lo que está entre [corchetes] y borra estas líneas de ayuda al terminar.
+IFT 320 | Gestión de Servicios Cloud A | Unidad 4
 
 ## 1. Integrantes y grupo
 
-- **Grupo:** G[00]
-- **Integrantes:** [Apellido Nombre] · [Apellido Nombre] · [Apellido Nombre]
-- **Fecha de entrega:** [AAAA-MM-DD]
+- Grupo: pendiente de confirmar.
+- Integrante: Nerquis Alexander Carrera Gaibor.
+- Integrantes restantes: pendientes de confirmar.
+- Fecha de elaboración: 10/12/2026.
 
 ## 2. Descripción del proyecto
 
-[En 3 o 4 líneas: qué necesita la Asesoría Jurídica del GAD Valle Andino, qué opciones comparamos y qué entregamos.]
+El GAD Valle Andino necesita implementar un asistente
+legal con inteligencia artificial para diez abogados.
+En este taller comparamos cinco alternativas tecnológicas
+considerando sus costos a tres años, seguridad,
+disponibilidad y facilidad de administración.
 
 ## 3. Estructura de la carpeta
 
 | Archivo | Contenido |
 | --- | --- |
-| `README.md` | Esta documentación. |
-| `taller-opciones-cloud.xlsx` | Supuestos, cotizaciones, TCO a 3 años, sensibilidad y matriz no monetaria. |
-| `informe/G00-informe-opciones-cloud.pdf` | Informe de resultados en el formato de informe de la universidad. |
+| README.md | Documentación del taller. |
+| taller-opciones-cloud.xlsx | Cotizaciones, TCO, sensibilidad y matriz de decisión. |
+| informe/ | Carpeta destinada al informe académico. |
+| evidencias/01-latencia.md | Resultados de la medición de latencia. |
 
 ## 4. Opciones cotizadas
 
-| Opción | Proveedor | Producto o plan | Precio sin IVA | Unidad | Enlace | Fecha de consulta |
-| --- | --- | --- | --- | --- | --- | --- |
-| Compra de equipos | [ ] | [servidor + GPU + UPS + respaldo] | [ ] | USD (una vez) | [ ] | [ ] |
-| IaaS | [ ] | [ ] | [ ] | USD por hora | [ ] | [ ] |
-| PaaS | [ ] | [ ] | [ ] | USD por hora | [ ] | [ ] |
-| SaaS A · por tokens | [ ] | [ ] | [entrada / salida] | USD por millón | [ ] | [ ] |
-| SaaS B · por usuario | [ ] | [ ] | [ ] | USD por usuario al mes | [ ] | [ ] |
+| Opción | Proveedor | Producto | Precio sin IVA | Unidad | Fuente | Fecha |
+| --- | --- | --- | ---: | --- | --- | --- |
+| Equipos propios | Proveedores ecuatorianos | Servidor, GPU, UPS y respaldo | Pendiente | Compra única | Excel | 2026-12-10 |
+| IaaS | AWS | EC2 g5.8xlarge | 2.448 | Hora | [AWS](https://aws.amazon.com/ec2/pricing/) | 2026-12-10 |
+| PaaS | AWS | SageMaker ml.g5.8xlarge | 3.060 | Hora | [AWS](https://aws.amazon.com/sagemaker/pricing/) | 2026-12-10 |
+| SaaS A | OpenAI | API | 0.75 entrada / 4.50 salida | Millón de tokens | [Precios API](https://developers.openai.com/api/docs/pricing) | 2026-12-10 |
+| SaaS B | OpenAI | ChatGPT Business | 25.00 | Usuario/mes | [Precios](https://openai.com/business/pricing/) | 2026-12-10 |
+
+Los precios registrados son preliminares. Las fuentes
+específicas se encuentran en el Excel. Falta confirmar
+el servidor, la garantía y las tarifas pendientes.
 
 ## 5. Resultados del TCO a 3 años
 
-| Opción | TCO 3 años con IVA (USD) | Sin marketing ni personal (USD) | Puesto |
-| --- | --- | --- | --- |
-| Compra de equipos | [ ] | [ ] | [ ] |
-| IaaS | [ ] | [ ] | [ ] |
-| PaaS | [ ] | [ ] | [ ] |
-| SaaS A · por tokens | [ ] | [ ] | [ ] |
-| SaaS B · por usuario | [ ] | [ ] | [ ] |
+| Opción | TCO con IVA (USD) | Sin gastos comunes (USD) | Puesto provisional |
+| --- | ---: | ---: | ---: |
+| Equipos propios | Pendiente | Pendiente | - |
+| IaaS | 99,598.56 | 27,598.56 | 3 |
+| PaaS | 100,857.46 | 28,857.46 | 4 |
+| SaaS A | 74,213.24 | 2,213.24 | 1 |
+| SaaS B | 82,350.00 | 10,350.00 | 2 |
 
-**Opción más barata:** [ ]
+Los gastos comunes de marketing y personal representan
+72,000 dólares durante los tres años.
 
-## 6. Sensibilidad
+La opción más económica entre las alternativas calculadas
+es SaaS A, mediante el pago por tokens.
 
-[¿En qué escenarios de la hoja «4 Sensibilidad» cambia la opción ganadora? ¿Qué supuesto pesa más?]
+## 6. Análisis de sensibilidad
 
-## 7. Recomendación
+| Escenario | Ganador provisional |
+| --- | --- |
+| Escenario base | SaaS A |
+| Infraestructura encendida 24/7 | SaaS A |
+| Doble de consultas | SaaS A |
+| Compromiso de un año | SaaS A |
+| Electricidad al doble | SaaS A |
 
-[Un párrafo: qué opción recomendamos, con su TCO, y por qué, incluidos los factores no monetarios.]
+Mantener las instancias encendidas permanentemente
+incrementa considerablemente los costos de IaaS y PaaS.
+La comparación definitiva requiere incorporar el costo
+completo de los equipos propios.
 
-Informe completo: [informe/G00-informe-opciones-cloud.pdf](informe/G00-informe-opciones-cloud.pdf)
+## 7. Recomendación preliminar
+
+Desde el punto de vista económico, SaaS por tokens
+presenta un costo favorable de 74,213.24 dólares
+durante tres años. Sin embargo, los equipos propios
+obtienen una mejor valoración no monetaria debido
+al control de los datos y la personalización del modelo.
+
+| Opción | Puntaje ponderado |
+| --- | ---: |
+| Equipos propios | 4.25/5 |
+| IaaS | 3.75/5 |
+| PaaS | 3.55/5 |
+| SaaS A | 2.70/5 |
+| SaaS B | 2.40/5 |
+
+La medición realizada desde Ecuador hacia AWS Virginia
+fue de 92 ms mediante CloudPing.
+
+Antes de adoptar una solución cloud se debe verificar
+el cumplimiento de la normativa de protección de datos,
+la confidencialidad y la disponibilidad del servicio.
+
+La decisión definitiva queda sujeta a completar las
+cotizaciones y verificar las condiciones contractuales.
 
 ## 8. Fuentes y autoevaluación
 
-**Fuentes**
+### Fuentes de referencia
 
-1. [Título de la página](https://…) — consultada el [AAAA-MM-DD].
+- [AWS EC2](https://aws.amazon.com/ec2/)
+- [AWS EBS](https://aws.amazon.com/ebs/pricing/)
+- [AWS S3](https://aws.amazon.com/s3/pricing/)
+- [AWS SageMaker](https://aws.amazon.com/sagemaker/pricing/)
+- [Calculadora AWS](https://calculator.aws/)
+- [OpenAI API](https://developers.openai.com/api/docs/pricing)
+- [OpenAI Business](https://openai.com/business/pricing/)
+- [Privacidad empresarial](https://openai.com/business-data/)
+- [SPDP Ecuador](https://www.spdp.gob.ec/)
+- [CloudPing](https://www.cloudping.info/)
 
-**Uso de herramientas de IA:** [ninguna / cuál y para qué]
+Fecha de investigación: 10/12/2026.
+Las fuentes específicas de precios están en el Excel.
 
-**Autoevaluación**
+### Uso de inteligencia artificial
 
-- [ ] Todas las celdas amarillas de las hojas 2, 4 y 5 están completas, con enlace y fecha de consulta.
-- [ ] La hoja «3 TCO» no muestra guiones en las filas de costos y comprobé a mano un cálculo de cada opción.
-- [ ] Los pesos de la hoja «5 No monetarios» suman 100 %.
-- [ ] El informe responde las partes 1 a 5 y usa el formato de informe de la universidad, con su carátula.
-- [ ] Este README tiene las ocho secciones y se ve bien en GitHub.
-- [ ] Hice al menos 5 commits etiquetados con el nombre de la carpeta y la pestaña Actions aparece en verde.
-- [ ] Pegué en Canvas el enlace de esta carpeta.
+Se utilizó ChatGPT como herramienta de apoyo para
+la investigación, programación, revisión de cálculos
+y organización de la documentación.
+
+### Autoevaluación
+
+- [ ] Todas las cotizaciones están completas y verificadas.
+- [ ] TCO definitivo comprobado.
+- [x] Los pesos de la matriz suman 100%.
+- [x] Medición de latencia realizada.
+- [ ] Informe académico terminado.
+- [ ] README revisado en GitHub.
+- [ ] Cinco commits realizados y Actions en verde.
+- [ ] Enlace entregado en Canvas.
